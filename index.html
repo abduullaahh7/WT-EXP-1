@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skybound Journeys | Where Every Destination Becomes a Story</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">Skybound Journeys</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#book">Book Journey</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="hero-content">
+            <h1>Skybound Journeys</h1>
+            <p class="tagline">Where Every Destination Becomes a Story</p>
+            <p class="adventure-text">Adventure Awaits. Are You Ready?</p>
+            <a href="#destinations" class="cta-button">Explore Destinations</a>
+        </div>
+        <div class="scroll-indicator"></div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations">
+        <div class="section-container">
+            <h2 class="section-title">Discover Amazing Destinations</h2>
+            <p class="section-subtitle">Handpicked destinations that will take your breath away</p>
+            
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80" alt="Paris" class="destination-image">
+                    <div class="destination-overlay">
+                        <h3 class="destination-name">Paris, France</h3>
+                        <p class="destination-details">Experience the city of love with 7 days exploring iconic landmarks, charming cafes, and world-class museums. Includes guided tours and river cruise.</p>
+                        <span class="price-tag">From $1,899</span>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1493780474015-ba834fd0ce2f?w=800&q=80" alt="Santorini" class="destination-image">
+                    <div class="destination-overlay">
+                        <h3 class="destination-name">Santorini, Greece</h3>
+                        <p class="destination-details">Bask in stunning sunsets and white-washed beauty. 6-day luxury package with beachfront resort, wine tasting, and island hopping adventures.</p>
+                        <span class="price-tag">From $2,299</span>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=800&q=80" alt="Kyoto" class="destination-image">
+                    <div class="destination-overlay">
+                        <h3 class="destination-name">Kyoto, Japan</h3>
+                        <p class="destination-details">Immerse yourself in ancient temples and traditional culture. 8 days featuring tea ceremonies, bamboo forests, and authentic cuisine experiences.</p>
+                        <span class="price-tag">From $2,599</span>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800&q=80" alt="Maldives" class="destination-image">
+                    <div class="destination-overlay">
+                        <h3 class="destination-name">Maldives</h3>
+                        <p class="destination-details">Paradise found in crystal-clear waters. 5-day all-inclusive luxury resort with overwater villa, snorkeling, spa treatments, and private beach access.</p>
+                        <span class="price-tag">From $3,499</span>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=800&q=80" alt="Iceland" class="destination-image">
+                    <div class="destination-overlay">
+                        <h3 class="destination-name">Reykjavik, Iceland</h3>
+                        <p class="destination-details">Witness nature's spectacular show. 7-day adventure including Northern Lights hunt, glacier hiking, Blue Lagoon, and Golden Circle tour.</p>
+                        <span class="price-tag">From $2,199</span>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=800&q=80" alt="Dubai" class="destination-image">
+                    <div class="destination-overlay">
+                        <h3 class="destination-name">Dubai, UAE</h3>
+                        <p class="destination-details">Modern luxury meets Arabian heritage. 6-day package with Burj Khalifa, desert safari, luxury shopping, and 5-star hotel accommodation.</p>
+                        <span class="price-tag">From $1,799</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Your Journey Section -->
+    <section id="book">
+        <div class="section-container">
+            <div class="book-container">
+                <div class="book-content">
+                    <h2 class="section-title">Book Your Journey</h2>
+                    <p style="font-size: 1.2rem; opacity: 0.9; margin-bottom: 2rem;">Ready to create memories that last a lifetime? Let us craft your perfect adventure.</p>
+                    
+                    <ul class="book-features">
+                        <li>Customized itineraries tailored to your preferences</li>
+                        <li>24/7 travel support throughout your journey</li>
+                        <li>Best price guarantee on all packages</li>
+                        <li>Flexible booking and cancellation policies</li>
+                        <li>Expert local guides at every destination</li>
+                        <li>Luxury accommodations and premium experiences</li>
+                    </ul>
+                </div>
+
+                <div class="book-form">
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="+1 (555) 000-0000" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="destination">Preferred Destination</label>
+                            <select id="destination" required>
+                                <option value="">Select a destination</option>
+                                <option value="paris">Paris, France</option>
+                                <option value="santorini">Santorini, Greece</option>
+                                <option value="kyoto">Kyoto, Japan</option>
+                                <option value="maldives">Maldives</option>
+                                <option value="iceland">Reykjavik, Iceland</option>
+                                <option value="dubai">Dubai, UAE</option>
+                                <option value="other">Other (Please specify in message)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="travelers">Number of Travelers</label>
+                            <input type="number" id="travelers" placeholder="2" min="1" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Preferred Travel Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Special Requests / Message</label>
+                            <textarea id="message" rows="4" placeholder="Tell us about your dream vacation..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Request Quote</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="section-container">
+            <h2 class="section-title">What Our Travelers Say</h2>
+            <p class="section-subtitle">Real stories from real adventures</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">Our trip to Santorini was absolutely magical! Skybound Journeys took care of every detail, from the stunning boutique hotel to the unforgettable sunset cruise. Can't wait to book our next adventure with them!</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&q=80" alt="Sarah Johnson" class="author-image">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Santorini Adventure</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">The Japan tour exceeded all expectations! From the serene temples of Kyoto to the bustling streets of Tokyo, every moment was perfectly orchestrated. The local guides were knowledgeable and friendly. Highly recommend!</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80" alt="Michael Chen" class="author-image">
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>Japan Cultural Tour</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">We celebrated our anniversary in the Maldives and it was pure paradise! The overwater villa, the pristine beaches, the exceptional service - everything was perfect. Thank you Skybound for making our dreams come true!</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&q=80" alt="Emily Rodriguez" class="author-image">
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <p>Maldives Luxury Escape</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p style="font-size: 1.2rem; opacity: 0.9; margin-bottom: 2rem;">Have questions? We're here to help plan your perfect journey</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <h3>Visit Us</h3>
+                                <p>123 Travel Boulevard<br>Adventure City, AC 12345</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <h3>Call Us</h3>
+                                <p>+1 (555) 123-4567<br>Mon-Fri: 9AM - 6PM</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-text">
+                                <h3>Email Us</h3>
+                                <p>hello@skyboundjourneys.com<br>support@skyboundjourneys.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" title="Facebook">f</a>
+                        <a href="#" title="Instagram">📷</a>
+                        <a href="#" title="Twitter">🐦</a>
+                        <a href="#" title="LinkedIn">in</a>
+                    </div>
+                </div>
+
+                <div class="book-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Your Email</label>
+                            <input type="email" id="contact-email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="How can we help?" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" rows="5" placeholder="Tell us more about your inquiry..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Skybound Journeys. All rights reserved. | Where Every Destination Becomes a Story</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
